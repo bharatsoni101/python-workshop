@@ -1,0 +1,10 @@
+#WAP to get 2 numbers and print their sum, subtraction, multiplication, division, floor division, modulus and exponentiation.
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+print("Sum: ", a + b)
+print("Subtraction: ", a - b)
+print("Multiplication: ", a * b)
+print("Division: ", a / b)
+print("Floor Division: ", a // b)
+print("Modulus: ", a % b)
+print("Exponentiation: ", a ** b)
